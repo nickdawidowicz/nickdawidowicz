@@ -17,3 +17,9 @@ Currently building a 3D action game in Unity 🎮
 - 🛡️ **Ethical hacking & pentesting:** breaking things (legally) to learn how to protect them
 - 🤖 **AI:** building with it, not just talking to it
 - ⚙️ **Automation & bots:** if I have to do it twice, I write a script for it 
+
+## Projects
+
+- [Mini To-Do](https://github.com/nickdawidowicz/mini-to-do)
+- [Mystery Trader Game](https://github.com/nickdawidowicz/mystery-trader-game)
+- [Tic-Tac-Toe](https://github.com/nickdawidowicz/Tic-Tac-Toe)
