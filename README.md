@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Nick (Mikołaj)
+## 👋 Hi, I'm Nickolas (Mikołaj)
 
 Computer Science student from Wrocław 🇵🇱, into programming, game dev and cybersecurity.
 Currently building a 3D action game in Unity 🎮
@@ -11,4 +11,4 @@ Currently building a 3D action game in Unity 🎮
 
 <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kali-linux&logoColor=white">
 
-**Interests:** game development · automation & bots · IT security
+**Interests:** game development · automation & bots · IT security · Pentesting 
